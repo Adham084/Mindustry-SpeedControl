@@ -1,0 +1,10 @@
+{
+	"name": "speed-control",
+	"displayName": "Speed Control",
+	"author": "[royal]Adham084[]",
+	"description": "Speeds up or slows down Mindustry.\nCredits to sk7725 for making TimeControl-7.\n\n[scarlet]Disclaimer: not intended for multiplayer use![]",
+	"version": "1.0",
+	"hidden": true,
+	"minGameVersion": 136,
+	repo: "Adham084/Mindustry-SpeedControl"
+}
